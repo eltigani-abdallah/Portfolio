@@ -225,6 +225,10 @@ img {
   margin-bottom: var(--space-md); /* space below image */
 }
 
+video.project-image {
+  display: block; /* video is inline by default */
+}
+
 .project-title {
   font-family: var(--font-display); /* chunky display font */
   font-size: 1.5rem; /* medium-large size */
