@@ -433,6 +433,15 @@ video.project-image {
   color: var(--color-accent-2); /* cyan on hover */
 }
 
+.project-external-link {
+  color: var(--color-accent-1); /* yellow text */
+  transition: color 0.3s ease;
+}
+
+.project-external-link:hover {
+  color: var(--color-accent-2); /* cyan on hover */
+}
+
 @media (max-width: 768px) {
   .project-details .container {
     grid-template-columns: 1fr; /* single column on mobile */
