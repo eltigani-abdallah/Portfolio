@@ -201,6 +201,12 @@ img {
   margin: 0 auto;
 }
 
+.project-card-link {
+  text-decoration: none; /* remove link underline */
+  color: inherit; /* inherit text color */
+  display: block; /* make link full card size */
+}
+
 .project-card {
   background-color: var(--color-surface); /* darker surface */
   border: 1px solid var(--color-border); /* subtle border */
