@@ -190,6 +190,7 @@ img {
   color: var(--color-accent-2); /* cyan accent */
   margin-bottom: var(--space-lg); /* space below heading */
   text-transform: uppercase;
+  text-align: center; /* center the title */
 }
 
 .projects-grid {
@@ -276,6 +277,7 @@ video.project-image {
   padding: var(--space-xl) var(--space-lg); /* large padding */
   border-top: 1px solid var(--color-border); /* top border to separate */
   background-color: var(--color-bg);
+  text-align: center; /* center all text */
 }
 
 .contact h2 {
@@ -292,12 +294,15 @@ video.project-image {
   font-size: 1.1rem;
   margin-bottom: var(--space-lg); /* space below paragraph */
   max-width: 600px;
+  margin-left: auto; /* center the paragraph */
+  margin-right: auto;
 }
 
 .contact-links {
   display: flex; /* horizontal link layout */
   gap: var(--space-md); /* space between links */
   flex-wrap: wrap; /* wrap on mobile */
+  justify-content: center; /* center links horizontally */
 }
 
 .contact-links a {
