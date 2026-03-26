@@ -24,8 +24,8 @@ navLinks.forEach((link) => {
     const targetId = link.getAttribute('href').slice(1); // get the section id from href
     const targetSection = document.getElementById(targetId); // find the target section
     const navHeight = document.querySelector('.nav').offsetHeight; // get nav height
-    targetSection.scrollIntoView({ behavior: 'smooth' }); // smooth scroll to section
-    window.scrollBy(0, -navHeight); // account for fixed nav height
+    const targetPosition = targetSection.offsetTop - navHeight; // calculate position accounting for nav
+    window.scrollTo({ top: targetPosition, behavior: 'smooth' }); // smooth scroll to position
   });
 });
 
